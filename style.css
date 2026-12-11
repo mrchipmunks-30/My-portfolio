@@ -279,10 +279,10 @@ margin:17px 0;
 }
 .about-grid{
     display: grid;
-    grid-template-columns: 1.15fr .85fr;
-    gap:80px;
+    grid-template-columns: 1fr .8fr;
+    gap:100px;
     margin-top: 42px;
-    align-items: start;
+    
 }
 .about-text p{
     color:var(--muted);
@@ -314,8 +314,6 @@ margin:17px 0;
 .fact-number{
     font:600 13px "Space Grotesk";
     color:var(--cyan);
-    min-width: 30px;
-    padding-top: 2px;
 }
 .fact b{
     font:600 15px "Space Grotesk";
